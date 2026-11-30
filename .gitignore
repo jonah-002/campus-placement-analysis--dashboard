@@ -1,0 +1,23 @@
+# Power BI Desktop / Project temporary & local files
+*.pbix.bak
+*.pbit.bak
+*.tmp
+~*
+*~$*
+*.lock
+
+# Power BI Project (.pbip) local workspace/cache files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Excel / CSV temporary lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+~$*.csv
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
